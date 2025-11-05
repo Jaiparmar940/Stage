@@ -1,0 +1,154 @@
+.performer-view {
+  min-height: 100vh;
+  background: #1a1a1a;
+  color: #e0e0e0;
+}
+
+.performer-header {
+  background: #2a2a2a;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.performer-header h1 {
+  margin: 0;
+  color: #fff;
+  font-size: 2rem;
+}
+
+.performer-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+}
+
+.status-indicator {
+  font-size: 1.2rem;
+}
+
+.status-indicator.connected {
+  color: #4caf50;
+}
+
+.status-indicator.disconnected {
+  color: #f44336;
+}
+
+.performer-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 30px;
+}
+
+.waiting-message {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+  text-align: center;
+}
+
+.waiting-message h2 {
+  color: #fff;
+  margin: 0 0 15px 0;
+}
+
+.waiting-message p {
+  color: #999;
+  margin: 0;
+}
+
+.performer-info-bar {
+  background: #2a2a2a;
+  padding: 15px 25px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+  display: flex;
+  gap: 40px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.info-label {
+  color: #999;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.info-value {
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.info-value.time {
+  color: #4caf50;
+  font-size: 1.3rem;
+}
+
+.script-display-performer {
+  background: #2a2a2a;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.script-header {
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #444;
+}
+
+.script-header h2 {
+  margin: 0;
+  color: #fff;
+  font-size: 1.8rem;
+}
+
+.script-content-performer {
+  background: #1a1a1a;
+  padding: 30px;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+.script-content-performer pre {
+  margin: 0;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  font-family: 'Courier New', 'Georgia', serif;
+  line-height: 1.8;
+  color: #e0e0e0;
+  font-size: 1.1rem;
+}
+
+/* Scrollbar styling for script content */
+.script-content-performer::-webkit-scrollbar {
+  width: 10px;
+}
+
+.script-content-performer::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+.script-content-performer::-webkit-scrollbar-thumb {
+  background: #555;
+  border-radius: 5px;
+}
+
+.script-content-performer::-webkit-scrollbar-thumb:hover {
+  background: #666;
+}
+

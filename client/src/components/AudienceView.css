@@ -1,0 +1,103 @@
+.audience-view {
+  min-height: 100vh;
+  background: #f5f5f5;
+}
+
+.status-bar {
+  background: white;
+  padding: 15px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  display: flex;
+  gap: 30px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.status-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.status-item .label {
+  font-weight: 600;
+  color: #666;
+}
+
+.status-item .value {
+  font-weight: 700;
+  color: #333;
+}
+
+.status-item .value.time {
+  color: #667eea;
+  font-size: 1.1rem;
+}
+
+.connection-status,
+.waiting-state {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+
+.status-message {
+  text-align: center;
+  padding: 40px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.status-message.error {
+  background: #fee;
+  color: #c33;
+}
+
+.status-message h2 {
+  margin: 0 0 10px 0;
+  color: #333;
+}
+
+.status-message p {
+  margin: 0;
+  color: #666;
+}
+
+.script-display {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.script-display h2 {
+  margin: 0 0 15px 0;
+  color: #333;
+  font-size: 1.5rem;
+}
+
+.script-content {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 6px;
+  border-left: 4px solid #667eea;
+}
+
+.script-content pre {
+  margin: 0;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  font-family: 'Georgia', serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+.script-content p {
+  margin: 0;
+  color: #666;
+  font-style: italic;
+}
+
